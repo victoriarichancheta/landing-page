@@ -1,5 +1,5 @@
 /* =========================================================
-   Landing Page – The Odin Project Foundations
+   Landing Page, The Odin Project Foundations
    Colors and font sizes follow the project's design specs.
    ========================================================= */
 
@@ -7,7 +7,7 @@
   --dark: #1f2937;
   --light: #f9faf8;
   --gray: #e5e7eb;
-  /* Fix 1: the design's blue (#3882f6) only gives 3.52:1 contrast with
+  /* the design's blue (#3882f6) only gives 3.52:1 contrast with
      the off-white text. WCAG AA needs 4.5:1, so a darker blue is used (4.94:1). */
   --blue: #2563eb;
   --max-width: 1100px;
@@ -90,7 +90,7 @@ a:focus-visible {
   font-size: 18px;
   color: var(--gray);
   text-decoration: none;
-  /* Fix 3: padding makes each link at least 44px tall, so it is easy to tap on a phone */
+  /* padding makes each link at least 44px tall, so it is easy to tap on a phone */
   display: inline-block;
   padding: 10px 4px;
 }

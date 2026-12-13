@@ -1,9 +1,9 @@
 # Landing Page
 
-A responsive, accessible landing page built for **ITE 10 – Practical Exercise 6: CSS and Responsive Web Design**,
+My landing page for ITE 10 Practical Exercise 6 (CSS and Responsive Web Design),
 based on the [Landing Page project](https://www.theodinproject.com/lessons/foundations-landing-page) from The Odin Project Foundations course.
 
-**Live site:** https://victoriarichancheta.github.io/landing-page/
+Live site: https://victoriarichancheta.github.io/landing-page/
 
 ## What it uses
 
@@ -23,6 +23,5 @@ based on the [Landing Page project](https://www.theodinproject.com/lessons/found
 ## Credits
 
 - Design: The Odin Project Foundations "Landing Page" project.
-- Illustrations in `images/` were made for this project.
+- Small icons in `images/` are simple SVG drawings I added for the cards.
 - Roboto font loaded from Google Fonts (SIL Open Font License).
-- AI assistance: this project was built with help from Claude (Anthropic), as acknowledged in the PE6 report.
