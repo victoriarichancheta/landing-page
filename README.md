@@ -3,6 +3,8 @@
 A responsive, accessible landing page built for **ITE 10 – Practical Exercise 6: CSS and Responsive Web Design**,
 based on the [Landing Page project](https://www.theodinproject.com/lessons/foundations-landing-page) from The Odin Project Foundations course.
 
+**Live site:** https://victoriarichancheta.github.io/landing-page/
+
 ## What it uses
 
 - One HTML file (`index.html`) and one stylesheet (`style.css`)
