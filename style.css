@@ -7,8 +7,8 @@
   --dark: #1f2937;
   --light: #f9faf8;
   --gray: #e5e7eb;
-  /* Fix 1: the design's blue (#3882f6) only gives 3.6:1 contrast with
-     white text. WCAG AA needs 4.5:1, so a darker blue is used (5.2:1). */
+  /* Fix 1: the design's blue (#3882f6) only gives 3.52:1 contrast with
+     the off-white text. WCAG AA needs 4.5:1, so a darker blue is used (4.94:1). */
   --blue: #2563eb;
   --max-width: 1100px;
 }
